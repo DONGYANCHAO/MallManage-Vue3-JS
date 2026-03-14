@@ -100,6 +100,40 @@ const users = [
             url: '/user/level'
           }
         ]
+      },
+      {
+        id: 600,
+        name: '数据统计',
+        icon: 'DataAnalysis',
+        url: '',
+        children: [
+          {
+            id: 601,
+            name: '仪表盘',
+            icon: 'Odometer',
+            url: '/statistics/dashboard'
+          },
+          {
+            id: 602,
+            name: '销售分析',
+            icon: 'TrendCharts',
+            url: '/statistics/salesChart'
+          }
+        ]
+      },
+      {
+        id: 700,
+        name: '营销管理',
+        icon: 'Promotion',
+        url: '',
+        children: [
+          {
+            id: 701,
+            name: '秒杀活动',
+            icon: 'Clock',
+            url: '/marketing/seckill/list'
+          }
+        ]
       }
     ],
     ruleNames: ['sys:user:list', 'sys:user:create', 'sys:user:update', 'sys:user:delete', 'sys:role:list']
