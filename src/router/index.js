@@ -126,6 +126,38 @@ const asyncRoutes = [
       title: "角色管理",
     },
   },
+  {
+    path: "/statistics/dashboard",
+    name: "/statistics/dashboard",
+    component: () => import("~/pages/statistics/dashboard.vue"),
+    meta: {
+      title: "数据统计",
+    },
+  },
+  {
+    path: "/statistics/salesChart",
+    name: "/statistics/salesChart",
+    component: () => import("~/pages/statistics/salesChart.vue"),
+    meta: {
+      title: "销售分析",
+    },
+  },
+  {
+    path: "/marketing/seckill/list",
+    name: "/marketing/seckill/list",
+    component: () => import("~/pages/marketing/seckill/list.vue"),
+    meta: {
+      title: "秒杀活动",
+    },
+  },
+  {
+    path: "/marketing/seckill/detail",
+    name: "/marketing/seckill/detail",
+    component: () => import("~/pages/marketing/seckill/detail.vue"),
+    meta: {
+      title: "活动详情",
+    },
+  },
 ];
 
 export const router = createRouter({
