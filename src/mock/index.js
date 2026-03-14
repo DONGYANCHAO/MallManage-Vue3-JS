@@ -7,6 +7,8 @@ import orderApi from './order.js'
 import shopApi from './shop.js'
 import commentApi from './comment.js'
 import homeApi from './home.js'
+import statisticsApi from './statistics.js'
+import seckillApi from './seckill.js'
 
 // 设置延迟时间
 Mock.setup({
@@ -39,6 +41,12 @@ commentApi()
 
 // 首页相关接口
 homeApi()
+
+// 数据统计相关接口
+statisticsApi()
+
+// 秒杀活动相关接口
+seckillApi()
 
 console.log('Mock service initialized successfully!')
 
